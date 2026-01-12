@@ -1,0 +1,24 @@
+POST http://localhost:3000/notes/create
+Content-Type: application/json
+
+{
+    "title" : "Segunda Nota",
+    "content": "Esta es la segunda nota de prueba"
+}
+
+### Edit
+
+PUT http://localhost:3000/notes/edit/6
+Content-Type: application/json
+
+{
+    "content": "Nota modificada"
+}
+
+### Get Notes
+
+GET http://localhost:3000/notes/myNotes
+
+### Delete
+
+DELETE http://localhost:3000/notes/delete/7
